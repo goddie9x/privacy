@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách quyền riêng tư - TMusic Player</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1, h2 { color: #2c3e50; }
+        h1 { border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 0; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
+        .back-link:hover { text-decoration: underline; }
+        .highlight {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 10px 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Quay lại danh sách ứng dụng</a>
+
+        <h1>Chính sách Quyền riêng tư - TMusic Player</h1>
+        <p><strong>Cập nhật lần cuối:</strong> 07/12/2026</p>
+
+        <p><strong>Hoàng Minh Tâm</strong> ("tôi", "nhà phát triển") xây dựng ứng dụng <strong>TMusic Player</strong> dưới dạng ứng dụng miễn phí. Dịch vụ này được cung cấp theo nguyên trạng.</p>
+        <p>Ứng dụng là trình phát nhạc cục bộ: quét các thư mục nhạc do bạn chọn trên thiết bị, xây dựng thư viện nhạc và phát các tệp âm thanh của chính bạn.</p>
+
+        <div class="highlight">
+            <strong>Tóm tắt:</strong> Ứng dụng <strong>KHÔNG</strong> thu thập, tải lên máy chủ, hay chia sẻ dữ liệu cá nhân với bên thứ ba. Thư viện nhạc, cài đặt và lịch sử nghe được lưu hoàn toàn cục bộ trên thiết bị của bạn.
+        </div>
+
+        <h2>1. Thu thập và sử dụng thông tin</h2>
+        <p>TMusic Player hoạt động ngoại tuyến. Ứng dụng không có tài khoản người dùng, không có quảng cáo, không dùng SDK phân tích (analytics), không có kết nối mạng và không gửi bất kỳ dữ liệu nào lên máy chủ của nhà phát triển.</p>
+
+        <h2>2. Dữ liệu lưu trữ cục bộ</h2>
+        <p>Các dữ liệu sau được lưu trên thiết bị (SharedPreferences / bộ nhớ ứng dụng) để ứng dụng nhớ lựa chọn của bạn:</p>
+        <ul>
+            <li>Cài đặt giao diện (sáng/tối), ngôn ngữ, tốc độ phát, chế độ lặp và trộn bài.</li>
+            <li>Danh sách thư mục quét nhạc và thư mục loại bỏ do bạn tự chọn.</li>
+            <li>Danh sách bài hát yêu thích, bài đang nghe và vị trí phát gần nhất.</li>
+            <li>Bộ nhớ đệm thư viện (đường dẫn tệp, tên bài, nghệ sĩ, album) để ứng dụng mở nhanh ở lần sau.</li>
+        </ul>
+        <p>Khi quét thư viện, ứng dụng chỉ đọc các tệp âm thanh trong thư mục bạn đã chọn (mặc định là thư mục Music của hệ thống), bao gồm thông tin bài hát và ảnh bìa nhúng trong tệp. Các tệp nhạc không bị sao chép đi nơi khác và không được tải lên mạng.</p>
+
+        <h2>3. Quyền truy cập thiết bị (Permissions)</h2>
+        <p>Trên Windows, ứng dụng truy cập thư mục Music của hệ thống và các thư mục bạn tự chọn để quét và phát nhạc. Ứng dụng không yêu cầu quyền mạng.</p>
+        <p>Trên Android, ứng dụng yêu cầu một số quyền để phát nhạc:</p>
+        <ul>
+            <li><strong>Đọc âm thanh/media (READ_MEDIA_AUDIO):</strong> Cho phép ứng dụng liệt kê các bài hát có trên thiết bị để xây dựng thư viện.</li>
+            <li><strong>Thông báo (POST_NOTIFICATIONS):</strong> Hiển thị điều khiển phát nhạc khi ứng dụng chạy nền.</li>
+            <li><strong>Dịch vụ chạy nền (Foreground Service):</strong> Giữ nhạc phát tiếp khi bạn dùng ứng dụng khác hoặc khóa màn hình.</li>
+        </ul>
+
+        <h2>4. Dữ liệu của trẻ em</h2>
+        <p>Ứng dụng không nhắm đến trẻ em dưới 13 tuổi và không thu thập thông tin nhận dạng cá nhân từ bất kỳ độ tuổi nào.</p>
+
+        <h2>5. Thay đổi chính sách</h2>
+        <p>Chính sách này có thể được cập nhật theo thời gian. Thay đổi có hiệu lực khi được đăng trên trang này. Bạn nên xem lại trang định kỳ.</p>
+
+        <h2>6. Liên hệ</h2>
+        <p>Mọi thắc mắc về chính sách quyền riêng tư, vui lòng liên hệ:</p>
+        <ul>
+            <li>Email: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a></li>
+            <li>Facebook: <a href="https://www.facebook.com/goddie9x/" target="_blank">Hoàng Minh Tâm</a></li>
+        </ul>
+    </div>
+</body>
+</html>
