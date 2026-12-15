@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách quyền riêng tư - Tai — Browser Assistant</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f9f9f9; }
+        .container { background-color: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1, h2 { color: #2c3e50; }
+        h1 { border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 0; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
+        .back-link:hover { text-decoration: underline; }
+        .highlight { background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 10px 15px; margin: 20px 0; border-radius: 4px; }
+        code { background: #f1f8ff; padding: 1px 5px; border-radius: 3px; font-size: 0.92em; }
+        .footer { margin-top: 40px; text-align: center; font-size: 0.9em; color: #7f8c8d; border-top: 1px solid #eee; padding-top: 20px; }
+        .footer a { color: #3498db; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Quay lại danh sách ứng dụng</a>
+
+        <h1>Chính sách quyền riêng tư - Tai — Browser Assistant</h1>
+        <p><em>Cập nhật lần cuối: 15/12/2026</em></p>
+        <p><strong>Tai — Browser Assistant</strong> là tiện ích mở rộng trên trình duyệt do <strong>Hoàng Minh Tâm</strong> phát triển. Tiện ích đi kèm của Tai, trợ lý AI cá nhân chạy dưới quyền kiểm soát của chính bạn (máy chủ Tai do bạn tự vận hành, địa chỉ đổi được trong tiện ích, kể cả máy chủ chạy trên máy của mình). Sau khi bạn ghép nối, Tai có thể nhờ tiện ích đọc trang, chuyển trang, bấm, gõ, chụp màn hình hoặc điền mật khẩu vào ô đăng nhập — chỉ trên những tab và trang web bạn đã duyệt, và chỉ với những thao tác bạn đã đồng ý trong Tai. Chưa ghép nối thì tiện ích không làm gì cả: không kết nối, không chạm vào bất kỳ trang nào.</p>
+
+        <h2>1. Dữ liệu được xử lý</h2>
+        <p>Tiện ích gửi mã thông báo ghép nối (pairing token) của bạn tới máy chủ Tai của chính bạn để xác thực kênh lệnh, và trả nội dung trang (văn bản, cấu trúc, ảnh chụp màn hình) về đúng máy chủ đó như kết quả của các lệnh bạn đã duyệt — không có gì được gửi đi nơi khác. Mã thông báo ghép nối là thông tin đăng nhập duy nhất tiện ích nắm giữ: các giá trị bí mật được lấy từ máy chủ Tai của bạn đúng lúc một lệnh cần đến, điền vào trang, và không bao giờ được lưu lại trong tiện ích. Quyền truy cập trang web được cấp từng địa chỉ một bằng thao tác bấm của chính bạn; bạn ngắt ghép nối bất cứ lúc nào trong tiện ích để thu hồi mã thông báo trên máy chủ và xóa sạch phía tiện ích.</p>
+        <p>Khai báo thu thập dữ liệu trong manifest của bản Firefox (<code>data_collection_permissions</code>): <code>authenticationInfo, websiteContent</code>.</p>
+
+        <h2>2. Dữ liệu lưu trữ cục bộ</h2>
+        <p>Cài đặt của tiện ích được lưu trong bộ nhớ trình duyệt trên thiết bị của bạn. Gỡ cài đặt tiện ích sẽ xóa dữ liệu của nó khỏi trình duyệt.</p>
+
+        <h2>3. Thay đổi chính sách</h2>
+        <p>Chính sách này có thể được cập nhật khi tiện ích có thay đổi về mặt kỹ thuật. Mọi thay đổi sẽ được công bố công khai tại trang này với ngày cập nhật mới.</p>
+
+        <h2>4. Liên hệ</h2>
+        <p>Mọi thắc mắc về chính sách quyền riêng tư, vui lòng liên hệ: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a>.</p>
+
+        <div class="footer">
+            <p><strong>Tác giả:</strong> Hoàng Minh Tâm<br>
+            Email liên hệ: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a></p>
+            <p>&copy; 2026 Hoàng Minh Tâm. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

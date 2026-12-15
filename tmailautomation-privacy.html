@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách Quyền riêng tư - TMailAutomation</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f9f9f9; }
+        .container { background-color: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1, h2 { color: #2c3e50; }
+        h1 { border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 0; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
+        .back-link:hover { text-decoration: underline; }
+        .highlight { background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 10px 15px; margin: 20px 0; border-radius: 4px; }
+        code { background: #f1f8ff; padding: 1px 5px; border-radius: 3px; font-size: 0.92em; }
+        .footer { margin-top: 40px; text-align: center; font-size: 0.9em; color: #7f8c8d; border-top: 1px solid #eee; padding-top: 20px; }
+        .footer a { color: #3498db; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Quay lại danh sách ứng dụng</a>
+
+        <h1>Chính sách Quyền riêng tư - TMailAutomation</h1>
+        <p><strong>Cập nhật lần cuối:</strong> 15/12/2026</p>
+        <p><strong>TMailAutomation</strong> là ứng dụng desktop Windows do <strong>Hoàng Minh Tâm</strong> phát triển, tự động hoá việc gửi email theo mẫu (template) và lịch hẹn, kèm kiểm tra file đính kèm trước khi gửi.</p>
+        <div class="highlight"><strong>Tóm tắt:</strong> TMailAutomation <strong>không thu thập dữ liệu cá nhân, không có analytics/telemetry/quảng cáo và không gửi dữ liệu tới máy chủ của nhà phát triển</strong> — nhà phát triển không vận hành máy chủ nào cho ứng dụng này. Ứng dụng chỉ kết nối tới các dịch vụ do chính bạn cấu hình (máy chủ SMTP, Google Drive, Telegram) bằng thông tin đăng nhập của chính bạn.</div>
+
+        <h2>1. Thu thập dữ liệu</h2>
+        <ul>
+            <li>Không yêu cầu tài khoản với nhà phát triển, không đăng nhập vào hệ thống của nhà phát triển.</li>
+            <li>Không phân tích hành vi, không đo từ xa, không quảng cáo, không theo dõi.</li>
+            <li>Nhà phát triển không nhận được bất kỳ dữ liệu nào từ ứng dụng.</li>
+        </ul>
+
+        <h2>2. Kết nối mạng (chỉ tới dịch vụ bạn tự cấu hình)</h2>
+        <p>Ứng dụng chỉ tạo các kết nối sau, tất cả đều do bạn chủ động cấu hình và kích hoạt:</p>
+        <ul>
+            <li><strong>Gửi email qua SMTP:</strong> ứng dụng kết nối tới máy chủ SMTP do bạn khai báo (ví dụ Gmail SMTP với App Password) để gửi email theo template/lịch bạn đặt. Nội dung email và file đính kèm đi thẳng từ máy của bạn tới máy chủ SMTP đó.</li>
+            <li><strong>Google Drive (tuỳ chọn):</strong> nếu bạn tự liên kết tài khoản Google Drive qua OAuth, ứng dụng dùng quyền <code>drive.readonly</code> (chỉ đọc) để kiểm tra và lấy file đính kèm từ Drive của chính bạn. Bạn cũng có thể dùng thư mục cục bộ đồng bộ sẵn thay cho Drive API. Ứng dụng không gửi email qua Gmail API; việc gửi luôn đi qua SMTP.</li>
+            <li><strong>File đính kèm bằng link (tuỳ chọn):</strong> nếu template của bạn chứa link file (Google Sheet/Docs/Drive chia sẻ công khai hoặc link file trực tiếp), ứng dụng tải file đó về lúc gửi để đính kèm. Việc tải dùng HTTP thông thường tới đúng link bạn dán.</li>
+            <li><strong>Telegram (tuỳ chọn):</strong> nếu bạn cấu hình bot Telegram của riêng bạn, ứng dụng gửi thông báo cảnh báo (ví dụ job bị chặn, chứng chỉ TLS sắp hết hạn) tới chat bạn chọn qua Telegram Bot API, bằng bot token của chính bạn.</li>
+            <li><strong>Kiểm tra chứng chỉ TLS (tuỳ chọn):</strong> nếu bạn bật theo dõi chứng chỉ, ứng dụng kết nối tới các địa chỉ bạn khai báo để đọc ngày hết hạn chứng chỉ của chúng.</li>
+        </ul>
+        <p>Ngoài các kết nối trên, ứng dụng không gửi dữ liệu đi đâu khác.</p>
+
+        <h2>3. Dữ liệu lưu trữ cục bộ</h2>
+        <p>Template, lịch hẹn, danh sách người nhận, cấu hình tài khoản và nhật ký chạy job được lưu cục bộ trên máy của bạn. Thông tin bí mật (mật khẩu SMTP/App Password, refresh token Drive, bot token Telegram) được mã hoá khi lưu bằng AES-256-GCM, với khoá chủ (master key) nằm trong kho thông tin đăng nhập của hệ điều hành (OS credential store) trên máy của bạn. File sao lưu xuất ra được mã hoá bằng mật khẩu do bạn đặt. Không dữ liệu nào trong số này được gửi cho nhà phát triển.</p>
+
+        <h2>4. Bên thứ ba</h2>
+        <p>Khi bạn cấu hình SMTP, Google Drive hay Telegram, dữ liệu liên quan (email bạn gửi, file bạn chọn, thông báo bạn đặt) được xử lý bởi chính các nhà cung cấp đó theo chính sách của họ, giống như khi bạn dùng trực tiếp dịch vụ của họ. Nhà phát triển không chia sẻ dữ liệu với bất kỳ bên thứ ba nào khác, vì nhà phát triển không thu thập dữ liệu.</p>
+
+        <h2>5. Dữ liệu của trẻ em</h2>
+        <p>Ứng dụng không thu thập dữ liệu của bất kỳ ai, kể cả trẻ em dưới 13 tuổi.</p>
+
+        <h2>6. Thay đổi chính sách</h2>
+        <p>Chính sách này có thể được cập nhật theo thời gian. Thay đổi có hiệu lực khi được đăng trên trang này kèm ngày cập nhật mới.</p>
+
+        <h2>7. Liên hệ</h2>
+        <p>Mọi thắc mắc về chính sách quyền riêng tư, vui lòng liên hệ: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a>.</p>
+
+        <div class="footer">
+            <p><strong>Tác giả:</strong> Hoàng Minh Tâm<br>
+            Email liên hệ: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a></p>
+            <p>&copy; 2026 Hoàng Minh Tâm. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

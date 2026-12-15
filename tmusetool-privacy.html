@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMuseTool — Chính sách quyền riêng tư / Privacy Policy</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f9f9f9; }
+        .container { background-color: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1, h2 { color: #2c3e50; }
+        h1 { border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 0; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
+        .back-link:hover { text-decoration: underline; }
+        .highlight { background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 10px 15px; margin: 20px 0; border-radius: 4px; }
+        code { background: #f1f8ff; padding: 1px 5px; border-radius: 3px; font-size: 0.92em; }
+        .footer { margin-top: 40px; text-align: center; font-size: 0.9em; color: #7f8c8d; border-top: 1px solid #eee; padding-top: 20px; }
+        .footer a { color: #3498db; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Quay lại danh sách ứng dụng</a>
+
+        <h1>TMuseTool — Chính sách quyền riêng tư</h1>
+        <p class="muted">Cập nhật lần cuối: 15/12/2026 · Áp dụng cho tiện ích TMuseTool trên Chrome, Microsoft Edge và Firefox.</p>
+
+        <h2>Tóm tắt</h2>
+        <p>TMuseTool <strong>không có máy chủ, không thu thập dữ liệu và không tự thực hiện bất kỳ yêu cầu mạng nào</strong>.
+        Mọi dữ liệu của tiện ích ở lại trong trình duyệt của bạn. Nhà phát triển không nhận được bất kỳ dữ liệu nào từ tiện ích.</p>
+
+        <h2>Dữ liệu nào được lưu, và ở đâu</h2>
+        <ul>
+          <li><strong>Cài đặt và quy tắc tin cậy</strong> (trang web, hành động, chat bạn đã tin; các tùy chọn bật/tắt)
+              được lưu bằng cơ chế đồng bộ của trình duyệt (<code>chrome.storage.sync</code> trên Chrome/Edge),
+              tức trình duyệt đồng bộ giữa các máy đăng nhập cùng tài khoản của chính bạn.</li>
+          <li><strong>Lịch sử cho phép</strong> (thẻ đã tự duyệt, bạn tự duyệt/từ chối, thẻ chờ/bị chặn),
+              <strong>dữ liệu token/connector/chat</strong> hiển thị trong popup và trạng thái đã-check side chat
+              được lưu bằng <code>chrome.storage.local</code>, chỉ trên máy này.</li>
+          <li>Bạn xóa được lịch sử trong popup hoặc trang Cài đặt của tiện ích bất cứ lúc nào.
+              Gỡ tiện ích sẽ xóa toàn bộ dữ liệu của nó khỏi trình duyệt.</li>
+        </ul>
+
+        <h2>Tiện ích quan sát gì trên muse.ai</h2>
+        <p>Để hiển thị token còn lại, connector đã kết nối và side chat có kết quả mới, tiện ích quan sát các phản hồi
+        JSON mà <strong>chính trang muse.ai tải về</strong> (ví dụ khi bạn mở Settings) cùng bộ nhớ đệm dữ liệu của trang.
+        Chỉ các trường hiển thị thuộc <strong>danh sách cho phép (whitelist)</strong> mới được trích xuất và lưu, gồm:
+        gói đăng ký, phần trăm hạn mức đã dùng/còn lại, thời điểm reset, số token mua thêm (topup),
+        tên và trạng thái connector, tiêu đề và thời gian cập nhật của chat, và một số trường cài đặt dạng số/chuỗi ngắn.</p>
+        <p>Trường có tên trông giống <strong>mật khẩu, token đăng nhập, cookie, khóa API, mã OTP hoặc email</strong>
+        bị loại bỏ ngay trong trang, trước khi bất cứ thứ gì được lưu. Nội dung tin nhắn trong các chat của bạn
+        không được trích xuất hay lưu trữ.</p>
+
+        <h2>Phạm vi hoạt động</h2>
+        <p>TMuseTool chỉ chạy trên <code>muse.ai</code> và các tên miền con của nó. Tiện ích chỉ bấm nút
+        Allow/Always allow trong thẻ phê duyệt của Muse theo quy tắc bạn tự đặt; thẻ mua hàng/thanh toán
+        không bao giờ được tự bấm. Tiện ích không chạy trên bất kỳ trang web nào khác và không thay đổi nội dung
+        trang ngoài việc bấm các nút phê duyệt đó.</p>
+
+        <h2>Chia sẻ dữ liệu</h2>
+        <p>Không có dữ liệu nào được gửi tới nhà phát triển hay bên thứ ba, vì tiện ích không có máy chủ và không
+        thực hiện yêu cầu mạng. Dữ liệu đồng bộ qua tài khoản trình duyệt của bạn (nếu có) do chính trình duyệt
+        của bạn xử lý theo chính sách của nhà cung cấp trình duyệt.</p>
+
+        <h2>Thay đổi chính sách</h2>
+        <p>Nếu chính sách này thay đổi, bản cập nhật sẽ được đăng tại địa chỉ này kèm ngày cập nhật mới.
+        Thay đổi về cách tiện ích xử lý dữ liệu sẽ được ghi rõ trong mô tả phiên bản trên cửa hàng tiện ích.</p>
+
+        <hr>
+
+        <h1>TMuseTool — Privacy Policy</h1>
+        <p class="muted">Last updated: December 15, 2026 · Applies to the TMuseTool extension on Chrome, Microsoft Edge, and Firefox.</p>
+
+        <h2>Summary</h2>
+        <p>TMuseTool <strong>has no server, collects no data, and makes no network requests of its own</strong>.
+        All extension data stays in your browser. The developer receives no data from the extension.</p>
+
+        <h2>What is stored, and where</h2>
+        <ul>
+          <li><strong>Settings and trust rules</strong> (sites, actions, and chats you trust; on/off options)
+              are stored with your browser's sync storage (<code>chrome.storage.sync</code> on Chrome/Edge),
+              meaning your browser syncs them between machines signed in to your own account.</li>
+          <li><strong>Approval history</strong> (auto-approved, manually approved/denied, waiting, and blocked cards),
+              the <strong>token/connector/chat data</strong> shown in the popup, and checked side-chat state
+              are stored with <code>chrome.storage.local</code>, on this machine only.</li>
+          <li>You can clear the history in the popup or the extension's Settings page at any time.
+              Uninstalling the extension deletes all of its data from the browser.</li>
+        </ul>
+
+        <h2>What the extension observes on muse.ai</h2>
+        <p>To show remaining tokens, connected connectors, and side chats with new results, the extension observes
+        JSON responses that <strong>the muse.ai page itself fetched</strong> (for example when you open Settings)
+        and the page's data cache. Only <strong>whitelisted display fields</strong> are extracted and stored:
+        subscription plan, used/remaining allowance percentage, reset time, additional (topup) token balance,
+        connector names and statuses, chat titles and update times, and a few short numeric/string settings fields.</p>
+        <p>Fields whose names look like <strong>passwords, login tokens, cookies, API keys, OTP codes, or emails</strong>
+        are dropped in the page, before anything is stored. The message content of your chats is never extracted or stored.</p>
+
+        <h2>Scope</h2>
+        <p>TMuseTool runs only on <code>muse.ai</code> and its subdomains. It only clicks Allow/Always allow
+        buttons in Muse approval cards according to rules you set; purchase/checkout cards are never auto-clicked.
+        It runs on no other website and does not modify page content beyond clicking those approval buttons.</p>
+
+        <h2>Data sharing</h2>
+        <p>No data is sent to the developer or any third party, because the extension has no server and makes no
+        network requests. Any sync through your browser account is handled by your browser under its provider's policy.</p>
+
+        <h2>Changes to this policy</h2>
+        <p>If this policy changes, the updated version will be posted at this address with a new update date.
+        Changes to how the extension handles data will be noted in the store listing's version notes.</p>
+
+        <div class="footer">
+            <p><strong>Tác giả:</strong> Hoàng Minh Tâm<br>
+            Email liên hệ: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a></p>
+            <p>&copy; 2026 Hoàng Minh Tâm. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
