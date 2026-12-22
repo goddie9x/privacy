@@ -1,49 +1,67 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chính sách quyền riêng tư - TMenuExtend</title>
-    <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f9f9f9; }
-        .container { background-color: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
-        h1, h2 { color: #2c3e50; }
-        h1 { border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 0; }
-        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
-        .back-link:hover { text-decoration: underline; }
-        .highlight { background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 10px 15px; margin: 20px 0; border-radius: 4px; }
-        code { background: #f1f8ff; padding: 1px 5px; border-radius: 3px; font-size: 0.92em; }
-        .footer { margin-top: 40px; text-align: center; font-size: 0.9em; color: #7f8c8d; border-top: 1px solid #eee; padding-top: 20px; }
-        .footer a { color: #3498db; text-decoration: none; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chính sách quyền riêng tư - TMenuExtend</title>
+<style>
+  body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.65; color: #24313d; margin: 0; background: #f4f7fa; }
+  .container { max-width: 820px; margin: 0 auto; padding: 40px 24px 56px; }
+  h1 { color: #0b4f9e; border-bottom: 3px solid #0f6fde; padding-bottom: 12px; }
+  h2 { color: #0b4f9e; margin-top: 28px; }
+  .highlight { color: #b3261e; font-weight: 700; }
+  .footer { margin-top: 44px; color: #5b6b7a; font-size: .92em; border-top: 1px solid #d7e0e8; padding-top: 18px; }
+</style>
 </head>
 <body>
-    <div class="container">
-        <a href="index.html" class="back-link">← Quay lại danh sách ứng dụng</a>
+<div class="container">
+  <h1>Chính sách quyền riêng tư của TMenuExtend</h1>
+  <p>TMenuExtend là trình quản lý menu chuột phải tùy biến. Nguyên tắc của tiện ích rất đơn giản:
+  mọi thứ chạy ngay trên máy của bạn, trừ khi chính bạn bật tính năng AI tùy chọn và đồng ý gửi nội dung.</p>
 
-        <h1>Chính sách quyền riêng tư - TMenuExtend</h1>
-        <p><em>Cập nhật lần cuối: 15/12/2026</em></p>
-        <p><strong>TMenuExtend</strong> là tiện ích mở rộng trên trình duyệt do <strong>Hoàng Minh Tâm</strong> phát triển. Tiện ích bổ sung menu chuột phải: tìm ảnh trên Google Lens, hoặc tóm tắt đoạn văn đang chọn và cả trang bằng Mistral, OpenAI hay Gemini với khóa API của chính bạn.</p>
+  <h2>1. Mặc định không gửi dữ liệu đi đâu</h2>
+  <p>Tóm tắt ngoại tuyến, tìm kiếm theo mẫu liên kết, biến đổi văn bản, đếm từ và các hành động có sẵn
+  đều xử lý tại chỗ trong trình duyệt. Tiện ích <span class="highlight">không thu thập</span> dữ liệu cá nhân,
+  không có máy chủ riêng của tác giả và không gắn mã theo dõi.</p>
 
-        <h2>1. Dữ liệu được xử lý</h2>
-        <p>Khi bạn yêu cầu tóm tắt, đoạn văn bạn chọn (hoặc văn bản của trang) cùng khóa API của chính bạn được gửi tới nhà cung cấp AI bạn đã chọn, vì đó là cách bản tóm tắt được tạo ra. Không có gì được gửi tới nhà phát triển tiện ích.</p>
-        <p>Khai báo thu thập dữ liệu trong manifest của bản Firefox (<code>data_collection_permissions</code>): <code>authenticationInfo, websiteContent</code>.</p>
+  <h2>2. Tính năng AI tùy chọn</h2>
+  <p>Chỉ khi bạn tự nhập khóa API, tích ô đồng ý trong phần Cài đặt AI và bấm một mục AI trong menu chuột phải,
+  đoạn văn bạn chọn hoặc nội dung trang hiện tại mới được gửi trực tiếp tới nhà cung cấp AI bạn đã chọn
+  (Mistral, OpenAI, Google Gemini hoặc một endpoint tương thích OpenAI do bạn tự khai), kèm khóa API của bạn.
+  Việc xử lý dữ liệu tại các nhà cung cấp đó tuân theo chính sách của họ:
+  mistral.ai/privacy, openai.com/policies/privacy-policy và policies.google.com/privacy.</p>
 
-        <h2>2. Dữ liệu lưu trữ cục bộ</h2>
-        <p>Cài đặt của tiện ích được lưu trong bộ nhớ trình duyệt trên thiết bị của bạn. Gỡ cài đặt tiện ích sẽ xóa dữ liệu của nó khỏi trình duyệt.</p>
+  <h2>3. Tìm kiếm hình ảnh và liên kết theo mẫu</h2>
+  <p>Khi bạn bấm một mục mở liên kết, trình duyệt mở địa chỉ được tạo từ mẫu bạn đã cấu hình,
+  ví dụ gửi địa chỉ hình ảnh tới Google Lens khi bạn chọn tìm ảnh tương tự.
+  Tiện ích không lưu lại lịch sử các lần bấm này.</p>
 
-        <h2>3. Thay đổi chính sách</h2>
-        <p>Chính sách này có thể được cập nhật khi tiện ích có thay đổi về mặt kỹ thuật. Mọi thay đổi sẽ được công bố công khai tại trang này với ngày cập nhật mới.</p>
+  <h2>4. Dữ liệu lưu trữ</h2>
+  <ul>
+    <li>Cấu hình menu và cài đặt AI không chứa bí mật được đồng bộ qua tài khoản Chrome của bạn
+    bằng bộ nhớ đồng bộ của trình duyệt, hoặc lưu tại chỗ nếu đồng bộ không khả dụng.</li>
+    <li>Khóa API, địa chỉ endpoint tự khai, trạng thái đồng ý gửi nội dung và lịch sử tóm tắt chỉ lưu trên thiết bị này
+    bằng bộ nhớ cục bộ của trình duyệt, không đồng bộ và không gửi tới tác giả.</li>
+    <li>Bạn có thể xóa khóa API và lịch sử tóm tắt bất cứ lúc nào trong trang tùy chọn của tiện ích.</li>
+  </ul>
 
-        <h2>4. Liên hệ</h2>
-        <p>Mọi thắc mắc về chính sách quyền riêng tư, vui lòng liên hệ: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a>.</p>
+  <h2>5. Quyền của tiện ích</h2>
+  <ul>
+    <li><code>contextMenus</code>: tạo và quản lý các mục trong menu chuột phải.</li>
+    <li><code>storage</code>: lưu cấu hình menu, cài đặt, khóa API và lịch sử như mô tả ở mục 4.</li>
+    <li><code>scripting</code> và <code>activeTab</code>: đọc nội dung trang hiện tại khi bạn bấm tóm tắt,
+    hiển thị panel kết quả và sao chép kết quả theo yêu cầu của bạn.</li>
+    <li>Quyền truy cập các địa chỉ API của Mistral, OpenAI và Google Gemini chỉ dùng cho tính năng AI tùy chọn ở mục 2.
+    Với endpoint tự khai, tiện ích chỉ xin quyền tới đúng địa chỉ bạn nhập, vào lúc bạn lưu cài đặt.</li>
+  </ul>
 
-        <div class="footer">
-            <p><strong>Tác giả:</strong> Hoàng Minh Tâm<br>
-            Email liên hệ: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a></p>
-            <p>Trang chủ: <a href="https://hmt9x.dev" target="_blank">hmt9x.dev</a></p>
-            <p>&copy; 2026 Hoàng Minh Tâm. All rights reserved.</p>
-        </div>
-    </div>
+  <h2>6. Thay đổi chính sách</h2>
+  <p>Khi tiện ích thay đổi cách xử lý dữ liệu, trang này sẽ được cập nhật tương ứng
+  và ghi rõ phiên bản áp dụng ở cuối trang.</p>
+
+  <div class="footer">
+    <p>Nhà phát triển: Hoàng Minh Tâm · Phiên bản áp dụng: 1.3 · Cập nhật: 22/12/2026</p>
+  </div>
+</div>
 </body>
 </html>
