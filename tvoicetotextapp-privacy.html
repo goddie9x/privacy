@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách Quyền riêng tư - TVoiceToTextApp</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f9f9f9; }
+        .container { background-color: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1, h2 { color: #2c3e50; }
+        h1 { border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 0; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
+        .back-link:hover { text-decoration: underline; }
+        .highlight { background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 10px 15px; margin: 20px 0; border-radius: 4px; }
+        code { background: #f1f8ff; padding: 1px 5px; border-radius: 3px; font-size: 0.92em; }
+        .footer { margin-top: 40px; text-align: center; font-size: 0.9em; color: #7f8c8d; border-top: 1px solid #eee; padding-top: 20px; }
+        .footer a { color: #3498db; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Quay lại danh sách ứng dụng</a>
+
+        <h1>Chính sách Quyền riêng tư - TVoiceToTextApp</h1>
+        <p><strong>Cập nhật lần cuối:</strong> 22/12/2026</p>
+        <p><strong>TVoiceToTextApp</strong> là ứng dụng gõ bằng giọng nói tiếng Việt và tiếng Anh cho Windows, do <strong>Hoàng Minh Tâm</strong> phát triển. Bạn nhấn phím tắt, nói, và ứng dụng gõ đoạn văn bản nhận dạng được vào ứng dụng bạn đang dùng.</p>
+        <div class="highlight"><strong>Tóm tắt:</strong> Âm thanh được xử lý hoàn toàn trên máy của bạn và <strong>không bao giờ được tải lên mạng</strong>. Ứng dụng không có tài khoản, không quảng cáo, không phân tích hành vi (analytics). Kết nối mạng duy nhất là tải mô hình nhận dạng giọng nói từ Hugging Face khi dùng lần đầu.</div>
+
+        <h2>1. Xử lý âm thanh</h2>
+        <p>TVoiceToTextApp nhận dạng giọng nói ngay trên thiết bị bằng mô hình PhoWhisper (tiếng Việt) và Whisper (tiếng Anh) chạy cục bộ. Âm thanh từ micro không rời khỏi máy của bạn: ứng dụng không tải âm thanh, đoạn ghi âm hay văn bản nhận dạng được lên bất kỳ máy chủ nào, và nhà phát triển không vận hành máy chủ nào nhận dữ liệu của ứng dụng này.</p>
+
+        <h2>2. Kết nối mạng duy nhất: tải mô hình</h2>
+        <p>Khi bạn dùng một ngôn ngữ lần đầu, ứng dụng tải mô hình nhận dạng giọng nói của ngôn ngữ đó (khoảng 190 MB mỗi mô hình) từ Hugging Face về máy và kiểm tra tính toàn vẹn của tệp bằng mã băm SHA-256 đã ghim sẵn trong ứng dụng. Đây là lưu lượng mạng duy nhất của ứng dụng. Sau khi mô hình đã tải xong, việc nhận dạng giọng nói hoạt động hoàn toàn ngoại tuyến.</p>
+
+        <h2>3. Micro và gõ phím mô phỏng</h2>
+        <p>Ứng dụng chỉ dùng micro trong lúc bạn đang đọc chính tả (sau khi bạn bật bằng phím tắt <code>Ctrl+Alt+G</code> và cho tới khi bạn tắt). Để đưa văn bản nhận dạng được vào ứng dụng bạn đang dùng, TVoiceToTextApp mô phỏng thao tác gõ bàn phím. Ứng dụng không ghi lại các phím bạn tự gõ.</p>
+
+        <h2>4. Dữ liệu lưu trữ cục bộ</h2>
+        <p>Cấu hình của bạn, lịch sử đọc chính tả và các mô hình đã tải được lưu trên chính máy của bạn, trong thư mục dữ liệu của ứng dụng (<code>%LocalAppData%\TVoiceToTextApp</code>). Dữ liệu này không rời khỏi máy của bạn. Gỡ cài đặt ứng dụng và xóa thư mục dữ liệu sẽ xóa toàn bộ.</p>
+
+        <h2>5. Thu thập dữ liệu</h2>
+        <p>TVoiceToTextApp không thu thập, truyền đi hay chia sẻ bất kỳ dữ liệu cá nhân nào. Ứng dụng không có hệ thống tài khoản, không quảng cáo, không phân tích hành vi (analytics), không đo từ xa (telemetry) và không theo dõi người dùng.</p>
+
+        <h2>6. Dữ liệu của trẻ em</h2>
+        <p>Ứng dụng không thu thập dữ liệu của bất kỳ ai, kể cả trẻ em dưới 13 tuổi.</p>
+
+        <h2>7. Thay đổi chính sách</h2>
+        <p>Chính sách này có thể được cập nhật theo thời gian. Thay đổi có hiệu lực khi được đăng trên trang này kèm ngày cập nhật mới.</p>
+
+        <h2>8. Liên hệ</h2>
+        <p>Mọi thắc mắc về chính sách quyền riêng tư, vui lòng liên hệ: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a>.</p>
+
+        <hr>
+
+        <h1>Privacy Policy - TVoiceToTextApp</h1>
+        <p><strong>Last updated:</strong> December 22, 2026</p>
+        <p><strong>TVoiceToTextApp</strong> is a Vietnamese and English voice typing app for Windows, developed by <strong>Hoàng Minh Tâm</strong>. You press a hotkey, speak, and the app types the recognized text into the application you are using.</p>
+        <div class="highlight"><strong>Summary:</strong> Audio is processed entirely on your device and is <strong>never uploaded</strong>. The app has no account system, no ads, and no analytics. Its only network traffic is downloading the speech recognition model from Hugging Face on first use.</div>
+
+        <h2>1. Audio processing</h2>
+        <p>TVoiceToTextApp recognizes speech on your device using locally running PhoWhisper (Vietnamese) and Whisper (English) models. Microphone audio never leaves your machine: the app does not upload audio, recordings, or recognized text to any server, and the developer operates no server that receives data from this app.</p>
+
+        <h2>2. The only network connection: model download</h2>
+        <p>The first time you use a language, the app downloads that language's speech recognition model (about 190 MB per model) from Hugging Face and verifies the file against a SHA-256 hash pinned in the app. This is the app's only network traffic. Once the model is downloaded, speech recognition works fully offline.</p>
+
+        <h2>3. Microphone and simulated keyboard input</h2>
+        <p>The app uses the microphone only while you are dictating (after you start dictation with the <code>Ctrl+Alt+G</code> hotkey and until you stop it). To insert the recognized text into the application you are using, TVoiceToTextApp simulates keyboard input. The app does not record keys you type yourself.</p>
+
+        <h2>4. Local storage</h2>
+        <p>Your settings, dictation history, and the downloaded models are stored on your own machine, in the app's data folder (<code>%LocalAppData%\TVoiceToTextApp</code>). This data never leaves your machine. Uninstalling the app and deleting its data folder removes it entirely.</p>
+
+        <h2>5. Data collection</h2>
+        <p>TVoiceToTextApp does not collect, transmit, or share any personal data. It has no account system, no ads, no analytics, no telemetry, and no user tracking.</p>
+
+        <h2>6. Children's privacy</h2>
+        <p>The app collects no data from anyone, including children under 13.</p>
+
+        <h2>7. Changes to this policy</h2>
+        <p>This policy may be updated over time. Changes take effect when posted on this page with a revised date.</p>
+
+        <h2>8. Contact</h2>
+        <p>For any privacy-related questions, please contact: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a>.</p>
+
+        <div class="footer">
+            <p><strong>Tác giả:</strong> Hoàng Minh Tâm<br>
+            Email liên hệ: <a href="mailto:boykeodang@gmail.com">boykeodang@gmail.com</a></p>
+            <p>Trang chủ: <a href="https://hmt9x.dev" target="_blank">hmt9x.dev</a></p>
+            <p>&copy; 2026 Hoàng Minh Tâm. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
